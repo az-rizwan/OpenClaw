@@ -111,7 +111,7 @@ jobs:
 
       - name: Prepare Git owner
         if: steps.scope.outputs.changed == 'true'
-        uses: openclaw/openclaw/.github/actions/git-owner@c30efcb58a050bc5c449381e732125662e87faae
+        uses: openclaw/openclaw/.github/actions/git-owner@acfa9e9e57819b001d512ade172de80219e970b4
 
       - name: Prepare trusted workflow audit configs
         if: github.event_name == 'pull_request' && steps.scope.outputs.changed == 'true'

@@ -114,7 +114,7 @@ jobs:
           submodules: false
 
       - name: Prepare Git owner
-        uses: openclaw/openclaw/.github/actions/git-owner@88095dc00eef288c3829909d4dc64a9e249fa7ef
+        uses: openclaw/openclaw/.github/actions/git-owner@acfa9e9e57819b001d512ade172de80219e970b4
 
       - name: Gate trusted main activity and hourly cadence
         id: gate
@@ -348,7 +348,7 @@ jobs:
           submodules: false
 
       - name: Prepare Git owner
-        uses: openclaw/openclaw/.github/actions/git-owner@88095dc00eef288c3829909d4dc64a9e249fa7ef
+        uses: openclaw/openclaw/.github/actions/git-owner@acfa9e9e57819b001d512ade172de80219e970b4
 
       - name: Setup Node environment
         uses: ./.github/actions/setup-node-env
