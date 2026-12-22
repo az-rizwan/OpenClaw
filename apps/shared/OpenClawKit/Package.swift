@@ -36,7 +36,7 @@ let package = Package(
         .package(path: "Tests/OpenClawWebKitTestSupport"),
         .package(url: "https://github.com/steipete/ElevenLabsKit", exact: "0.1.3"),
         .package(url: "https://github.com/groue/GRDB.swift.git", exact: "7.12.1"),
-        .package(url: "https://github.com/mgriebling/SwiftMath", exact: "1.8.0"),
+        .package(url: "https://github.com/mgriebling/SwiftMath", exact: "1.8.1"),
         .package(url: "https://github.com/swiftlang/swift-markdown", exact: "0.9.0"),
     ],
     targets: [
